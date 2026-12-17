@@ -1,105 +1,25 @@
-<!-- ================= HEADER ================= -->
-<div align="center">
-  <!-- Coding / AI / Automation themed GIF -->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2l0MzA0cjJxNnQzdnNlMzkzbHo0dzVzNG14YzU2am51Nmt0OWJ1NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2Y9C9fCZgUDMIzP4Fr/giphy.gif" 
-       alt="Coding Terminal Animation" />
-  <h1 style="font-family: 'Segoe UI', sans-serif; color:#00f7ff;">Hi, I'm RAM 👋</h1>
-  <p style="color:#a0a0a0;">AI · Cloud · Automation · Data Science · HCI & Visual Analytics</p>
-</div>
+# Hi, I'm Ram
 
----
+I build practical software around local language-model workflows, knowledge representation, and interactive data visualization. My strongest work is in Python and TypeScript, with an emphasis on making data paths and model outputs inspectable.
 
-## 💻 About Me
-I design and build **high-end systems** that combine:
+## Selected projects
 
-- **AI & Machine Learning:** NLP, Computer Vision, Text-to-Speech, Speech-to-Text, Translation, Text Visualization  
-- **Data & Visual Analytics:** D3.js, Plotly, interactive dashboards, HCI-focused experiments  
-- **Automation & Workflow:** n8n, CI/CD, cloud pipelines, DevOps automation  
-- **Cloud Platforms:** AWS, Google Cloud, IBM Cloud, Oracle Cloud  
+- **[Local PDF and DOCX Category Extractor](https://github.com/rampedro/local-llm-Pdf-Analyser)** — experimental document extraction flows using PyMuPDF/python-docx and local Ollama models. The versioned examples explore prompt-based extraction and retrieval; outputs are free-form and need source review.
+- **[Medical Knowledge-Graph Embedding Experiment](https://github.com/rampedro/medical-embedding)** — a PyTorch prototype using synthetic clinical features and hand-authored relationship rules. It is not clinically validated and is not intended for patient care.
+- **[Svelte + FastAPI Data Dashboard](https://github.com/rampedro/sevelte-python-d3fc)** — a local full-stack dashboard that serves sample CSV data through FastAPI and renders maps and charts with Svelte, MapLibre, D3FC, and Deck.gl.
 
-I merge **data, design, code, and AI** to create **interactive dashboards, automated systems, and intelligent applications**.  
+## Portfolio progression
 
----
+- **2018–2020:** Biomedical information retrieval and reproducible research documentation
+- **2020–2022:** Ontology grounding and developer experience
+- **2022–present:** AI software and content systems
 
-## 🛠 Skills & Tools
+This is a project-focus timeline, not a list of employers or job titles. The repositories above show current examples of those themes; each README documents its implementation scope and limitations.
 
+## How I approach engineering
 
+I prefer explicit inputs and outputs, reproducible setup steps, and clear boundaries around what a prototype can and cannot claim. For AI-assisted workflows, I treat generated content as a draft that needs checks against its source—not as ground truth.
 
-<div class="skills-stage">
-  <div class="skills-wrapper">
-    <!-- Programming & Scripting -->
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
-    <img src="https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql&logoColor=white" alt="SQL"/>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"/>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"/>
-    <img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" alt="Keras"/>
-    <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI"/>
-    <img src="https://img.shields.io/badge/NLP-8E44AD?style=flat" alt="NLP"/>
-    <img src="https://img.shields.io/badge/ComputerVision-3498DB?style=flat" alt="Computer Vision"/>
-    <img src="https://img.shields.io/badge/Scikit-learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-    <img src="https://img.shields.io/badge/XGBoost-FF9900?style=flat&logo=xgboost&logoColor=white" alt="XGBoost"/>
-    <img src="https://img.shields.io/badge/LangChain-7928CA?style=flat&logo=langchain&logoColor=white" alt="LangChain"/>
-    <img src="https://img.shields.io/badge/Transformers-FF6F00?style=flat&logo=transformers&logoColor=white" alt="Transformers"/>
-    <img src="https://img.shields.io/badge/LLama-00B0F0?style=flat" alt="LLaMA"/>
-    <img src="https://img.shields.io/badge/GPT-00C8FF?style=flat" alt="GPT"/>
-    <img src="https://img.shields.io/badge/VectorDB-Purple?style=flat" alt="VectorDB"/>
-    <img src="https://img.shields.io/badge/Embeddings-FF69B4?style=flat" alt="Embeddings"/>
-    <img src="https://img.shields.io/badge/FAISS-0078D7?style=flat" alt="FAISS"/>
-    <img src="https://img.shields.io/badge/Chroma-FF8800?style=flat" alt="Chroma"/>
-    <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3.js&logoColor=white" alt="D3.js"/>
-    <img src="https://img.shields.io/badge/Plotly-3F4B7B?style=flat&logo=plotly&logoColor=white" alt="Plotly"/>
-    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-    <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat" alt="Seaborn"/>
-    <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
-    <img src="https://img.shields.io/badge/Numpy-013243?style=flat&logo=numpy&logoColor=white" alt="Numpy"/>
-    <img src="https://img.shields.io/badge/n8n-A662ED?style=flat&logo=n8n&logoColor=white" alt="n8n"/>
-    <img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white" alt="Git"/>
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-    <img src="https://img.shields.io/badge/CI-CD-FF6F00?style=flat" alt="CI/CD"/>
-    <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS"/>
-    <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
-    <img src="https://img.shields.io/badge/IBM_Cloud-054ADA?style=flat&logo=ibm&logoColor=white" alt="IBM Cloud"/>
-    <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
-    <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" alt="Azure"/>
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma"/>
-    <img src="https://img.shields.io/badge/AdobeXD-FF61F6?style=flat&logo=adobexd&logoColor=white" alt="Adobe XD"/>
-    <img src="https://img.shields.io/badge/Sketch-F7B500?style=flat&logo=sketch&logoColor=white" alt="Sketch"/>
-    <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white" alt="Canva"/>
-    <img src="https://img.shields.io/badge/HCI-8E44AD?style=flat" alt="HCI"/>
-    <img src="https://img.shields.io/badge/UX-FF6F61?style=flat" alt="UX"/>
-    <img src="https://img.shields.io/badge/Text-Visualization-3498DB?style=flat" alt="Text Visualization"/>
-    <img src="https://img.shields.io/badge/Data-Pipelines-2ECC71?style=flat" alt="Data Pipelines"/>
-  </div>
-</div>
+## Contact
 
-
----
-
-<!-- ================= UPDATED CODING GIF ================= -->
-<div align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW5xbWwxMzUxa2lscGFlbWxvc2RxenN6aGhyNm1kbGY4dzQ2bndrOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zwYerIlI3MhFN4RV9i/giphy.gif" 
-       alt="Modern Coding Animation" width="500"/>
-</div>
-
----
-
-## 🚀 My Interests
-
-### 🌐 Visual Analyics
-Interactive dashboard combining **AI, HCI, Text Visualization, Cloud & Automation**  
-[![Live Demo](https://img.shields.io/badge/Live-Dashboard-blue?style=flat)](https://github.com/your/portfolio)
-
-### 🤖 Speech Translation, Transcription and Synthesis
-Integrates **Text-to-Speech, Speech-to-Text, Translation, NLP**, and **cloud deployment**  
-
-### 📊 Research And Development
-Interactive dashboards, visual analytic and geospatial visuazlaiton using **Javasctip**, **Python**, **R**  for human-centered interactive analytics.
-
-
-
+For questions or collaboration, reach me through [GitHub](https://github.com/rampedro).
