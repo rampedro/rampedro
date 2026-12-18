@@ -1,6 +1,6 @@
 # Visual Analytics | Human-Computer Interaction (HCI) | Explainable AI (HCXAI) | Local-First & Collaborative AI Systems
 
-Architecting local-first AI systems, sovereign web platforms, and high-scale visual analytics environments across Python, TypeScript, Rust, and WebGPU/WebAssembly. My work spans quantized edge inference, multi-agent orchestration, privacy-preserving data extraction, knowledge graphs, and human-in-the-loop sensemaking interfaces—combining progressive multi-scale rendering, spatial encodings, and explainable AI (HCXAI) to make complex datasets and model behavior directly inspectable.
+Architecting local-first AI systems, sovereign web platforms, and high-scale visual analytics environments across Python, TypeScript, Rust, and WebGPU/WebAssembly. My work spans quantized edge inference, multi-agent orchestration, privacy-preserving data extraction, knowledge graphs, and human-in-the-loop sensemaking interfaces—combining progressive multi-scale rendering, spatial encodings, and Human Computer and AI Interaction  (HCAI) to make complex designs to address high dimensional datasets and model behaviours visible and directly inspectable.
 
 ## Selected projects
 
