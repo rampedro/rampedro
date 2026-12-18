@@ -1,6 +1,6 @@
-# Ram | AI Software Engineering
+# Visual Analytics | Human-Computer Interaction (HCI) | Explainable AI (HCXAI) | Local-First & Collaborative AI Systems
 
-I build Python and TypeScript prototypes for local language-model workflows, document parsing, knowledge representation, and interactive data visualization. I document the actual data path, setup, and limitations so readers can distinguish a working experiment from a proposed production design.
+Architecting local-first AI systems, sovereign web platforms, and high-scale visual analytics environments across Python, TypeScript, Rust, and WebGPU/WebAssembly. My work spans quantized edge inference, multi-agent orchestration, privacy-preserving data extraction, knowledge graphs, and human-in-the-loop sensemaking interfaces—combining progressive multi-scale rendering, spatial encodings, and explainable AI (HCXAI) to make complex datasets and model behavior directly inspectable.
 
 ## Selected projects
 
