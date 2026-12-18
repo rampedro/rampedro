@@ -1,25 +1,45 @@
-# Hi, I'm Ram
+# Ram | AI Software Engineering
 
-I build practical software around local language-model workflows, knowledge representation, and interactive data visualization. My strongest work is in Python and TypeScript, with an emphasis on making data paths and model outputs inspectable.
+I build Python and TypeScript prototypes for local language-model workflows, document parsing, knowledge representation, and interactive data visualization. I document the actual data path, setup, and limitations so readers can distinguish a working experiment from a proposed production design.
 
 ## Selected projects
 
-- **[Local PDF and DOCX Category Extractor](https://github.com/rampedro/local-llm-Pdf-Analyser)** — experimental document extraction flows using PyMuPDF/python-docx and local Ollama models. The versioned examples explore prompt-based extraction and retrieval; outputs are free-form and need source review.
-- **[Medical Knowledge-Graph Embedding Experiment](https://github.com/rampedro/medical-embedding)** — a PyTorch prototype using synthetic clinical features and hand-authored relationship rules. It is not clinically validated and is not intended for patient care.
-- **[Svelte + FastAPI Data Dashboard](https://github.com/rampedro/sevelte-python-d3fc)** — a local full-stack dashboard that serves sample CSV data through FastAPI and renders maps and charts with Svelte, MapLibre, D3FC, and Deck.gl.
+- **[Local research-document extraction](https://github.com/rampedro/local-llm-Pdf-Analyser)** — Python examples that extract text from PDF/DOCX files and use local Ollama prompts; versioned experiments also explore embeddings, ChromaDB, and LlamaIndex. The direct extraction path returns free-form output, not validated or cited fields.
+- **[Medical knowledge-graph embedding experiment](https://github.com/rampedro/medical-embedding)** — PyTorch model trained using synthetic clinical feature vectors and hand-authored relationship rules. It is not clinically validated and is not intended for patient care.
+- **[Interactive data dashboard](https://github.com/rampedro/sevelte-python-d3fc)** — Svelte frontend and FastAPI endpoints over sample CSV data, with MapLibre maps, D3FC charts, and Deck.gl components.
 
-## Portfolio progression
+## Engineering focus over time
 
 - **2018–2020:** Biomedical information retrieval and reproducible research documentation
 - **2020–2022:** Ontology grounding and developer experience
-- **2022–present:** AI software and content systems
+- **2022–present:** AI software and content systems engineering, aligned with my focus on Senior AI Software Engineer roles
 
-This is a project-focus timeline, not a list of employers or job titles. The repositories above show current examples of those themes; each README documents its implementation scope and limitations.
+These are areas of focus, not a claim of specific employers or job titles. Project READMEs describe the evidence and constraints of each implementation.
 
-## How I approach engineering
+## System-design practice: automated documentation pipeline
 
-I prefer explicit inputs and outputs, reproducible setup steps, and clear boundaries around what a prototype can and cannot claim. For AI-assisted workflows, I treat generated content as a draft that needs checks against its source—not as ground truth.
+This is a proposed architecture for interview discussion, not a feature currently implemented in the projects above:
+
+```mermaid
+flowchart LR
+    A[Git push] --> B[Markdown and OpenAPI parser]
+    B --> C[Isolated example runner]
+    C --> D[LLM draft with versioned RAG sources]
+    D --> E[Schema and citation evaluator]
+    E --> F[Human review of diff and evidence]
+    F --> G[Static publish after approval]
+    E --> H[Failure report: schema, source, or rate limit]
+    H --> F
+```
+
+A deterministic grader can check whether cited source identifiers exist, whether quoted spans match retrieved text, and whether required output fields validate against a schema. The evaluator should not treat an LLM's confidence as evidence. Markdown/OpenAPI parsing should produce typed blocks before code examples are sent to an isolated runner.
+
+For a portfolio walkthrough, I would examine failure cases such as a generated parameter absent from the source spec, a stale API reference, a failed or rate-limited request, and a citation that does not support a claim. A review interface should show the source span, proposed diff, schema errors, and execution status, allowing the reviewer to approve, edit, or reject rather than silently accepting model output. These are design criteria, not current features of the extraction prototype.
+
+## Visual design principles
+
+For future reviewer-facing tools, a Cyber-Gold/Emerald-Leaf palette can distinguish source evidence, generated drafts, and validation status—but status must also be conveyed with labels and icons, not color alone. Glass-like panels or shimmer may be used sparingly as decorative treatments; avoid shimmer on validation failures or other states where motion could obscure meaning. For visual analytics, prefer readable tables and keyboard-accessible filters alongside D3/WebGL charts, with WebGL reserved for datasets large enough to benefit from it.
 
 ## Contact
 
-For questions or collaboration, reach me through [GitHub](https://github.com/rampedro).
+Reach me through [GitHub](https://github.com/rampedro).
