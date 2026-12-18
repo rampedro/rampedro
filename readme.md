@@ -16,7 +16,10 @@ Architecting local-first AI systems, sovereign web platforms, and high-scale vis
 
 These are areas of focus, not a claim of specific employers or job titles. Project READMEs describe the evidence and constraints of each implementation.
 
-## System-design practice: automated documentation pipeline
+
+
+
+#### This is a live project for System-design practice: Automated documentation pipeline
 
 This is a proposed architecture for interview discussion, not a feature currently implemented in the projects above:
 
